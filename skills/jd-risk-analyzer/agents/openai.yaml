@@ -1,0 +1,4 @@
+interface:
+  display_name: "JD 风险分析器"
+  short_description: "拆解 JD 匹配点、硬性要求与风险"
+  default_prompt: "Use $jd-risk-analyzer to analyze this JD for requirements, fit, risks, and narrative angles."

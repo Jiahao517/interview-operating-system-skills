@@ -1,0 +1,4 @@
+interface:
+  display_name: "Offer 决策计划"
+  short_description: "比较薪酬、风险、BATNA 与阈值"
+  default_prompt: "Use $offer-decision-planner to compare this offer against BATNA, risks, and accept or negotiate thresholds."

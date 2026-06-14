@@ -1,0 +1,4 @@
+interface:
+  display_name: "面试后复盘"
+  short_description: "提取面试复盘信号、风险与下一步"
+  default_prompt: "Use $post-interview-review to structure this post-interview debrief into signals, risks, and next steps."

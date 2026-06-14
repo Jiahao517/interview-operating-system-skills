@@ -1,0 +1,4 @@
+interface:
+  display_name: "话术库适配器"
+  short_description: "沉淀、改写并评估可复用面试话术"
+  default_prompt: "Use $script-library-adapter to refine and classify this reusable interview script."

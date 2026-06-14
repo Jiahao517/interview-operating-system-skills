@@ -1,0 +1,4 @@
+interface:
+  display_name: "机会卡生成器"
+  short_description: "从 JD 和沟通信息生成结构化机会卡"
+  default_prompt: "Use $opportunity-card-generator to turn this JD and recruiter context into a structured opportunity card."

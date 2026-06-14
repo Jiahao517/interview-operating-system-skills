@@ -1,0 +1,4 @@
+interface:
+  display_name: "面试作战卡"
+  short_description: "生成面试前可快速阅读的作战卡"
+  default_prompt: "Use $interview-battle-card to create a compact interview preparation card for this upcoming round."
